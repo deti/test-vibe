@@ -31,7 +31,9 @@ dev = [
 bugs = "https://github.com/deti/test-vibe"
 
 [project.scripts]
+hello-world = "test_vibe.cli.hello_world:main"
 show-settings = "test_vibe.cli.show_settings:main"
+current-time = "test_vibe.cli.current_time:main"
 serve = "test_vibe.cli.serve:main"
 
 # Configure hatchling to find packages in src/
