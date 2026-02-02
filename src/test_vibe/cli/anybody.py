@@ -1,0 +1,10 @@
+"""CLI command to check if anybody is there."""
+
+
+def main() -> None:
+    """Print 'Is there anybody there?' to stdout."""
+    print("Is there anybody there?")  # noqa: T201
+
+
+if __name__ == "__main__":  # pragma: no cover - CLI entry point
+    main()
