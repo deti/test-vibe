@@ -34,6 +34,7 @@ bugs = "https://github.com/deti/test-vibe"
 show-settings = "test_vibe.cli.show_settings:main"
 serve = "test_vibe.cli.serve:main"
 hello-world = "test_vibe.cli.hello_world:main"
+anybody-there = "test_vibe.cli.anybody_there:main"
 
 # Configure hatchling to find packages in src/
 [tool.hatch.build.targets.wheel]
