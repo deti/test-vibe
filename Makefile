@@ -7,6 +7,7 @@
 	test-cov \
 	lint \
 	clean \
+	hello \
 	show-settings \
 	serve
 
@@ -46,6 +47,9 @@ clean:  ## Clean up generated files
 	rm -rf htmlcov/
 	rm -rf .pytest_cache/
 	rm -rf .ruff_cache/
+
+hello:  ## Print Hello world
+	uv run hello
 
 show-settings:  ## Show current application settings
 	uv run show-settings
