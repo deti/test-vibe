@@ -31,6 +31,7 @@ dev = [
 bugs = "https://github.com/deti/test-vibe"
 
 [project.scripts]
+hello = "test_vibe.cli.hello:main"
 show-settings = "test_vibe.cli.show_settings:main"
 serve = "test_vibe.cli.serve:main"
 
